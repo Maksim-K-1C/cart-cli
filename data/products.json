@@ -1,0 +1,6 @@
+[
+  {"name": "Книга", "category": "book", "price": 500},
+  {"name": "Журнал", "category": "magazine", "price": 1000},
+  {"name": "Комикс", "category": "book", "price": 700},
+  {"name": "Газета", "category": "magazine", "price": 100}
+]
