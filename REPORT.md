@@ -72,3 +72,16 @@ OK
 [2026-12-13 19:52:22] [ERROR] Битый JSON или неверная структура в data/broken.json: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
 ```
 
+## 6. Граф истории коммитов (`git log --graph --oneline --all`)
+
+```text
+*   3953e6a (HEAD -> main, origin/main) Merge branch 'docs/report'
+|\  
+| * 545143e (docs/report) docs: add lab report with negative tests and exit codes
+|/  
+* f751799 docs: add README with usage examples and CLI reference
+* 582a4e7 (feature/cli) feat: add CLI interface and file IO with error handling
+* ecfa6be (feature/refactoring) test: add smoke tests for factories, decorators, analyzer and pipeline
+* 5fb3a18 refactor: split LR8 code into modular package
+* 0be984f chore: initialize project structure and sample data
+```
